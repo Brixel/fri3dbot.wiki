@@ -3,7 +3,7 @@
 ***
 
 ## Table of contents
-1. What is fri3dbot
+1. [What is fri3dbot?](https://github.com/Brixel/fri3dbot/wiki/What-is-fri3dbot)
 1. Faces, transitions and emotions
 1. The SceneDirector script
 1. The Overlay script
