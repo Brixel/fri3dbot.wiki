@@ -14,6 +14,7 @@ To see the faces, take a look at [this](https://github.com/Brixel/fri3dbot/wiki/
 * -- _transition_testbeeld1: a classic 'no signal' picture.
 * -- _transition_testbeeld2: another 'no signal' picture.
 * -- _transition_xpScreensaver: it's actually the windows vista screensaver :) just to get some people on edge ;).
+* -- _transition_Fri3dlogo: a fading fri3dlogo
 
 
 This is the current set of faces and their emotions:
