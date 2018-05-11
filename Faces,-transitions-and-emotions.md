@@ -15,6 +15,7 @@ To see the faces, take a look at [this](https://github.com/Brixel/fri3dbot/wiki/
 * -- _transition_testbeeld2: another 'no signal' picture.
 * -- _transition_xpScreensaver: it's actually the windows vista screensaver :) just to get some people on edge ;).
 * -- _transition_Fri3dlogo: a fading fri3dlogo
+* -- _transition_clear: just a black screen to show for a second. faces scripts look for _trans in a name to know when to destroy themselves. This transition is only used when interaction is changing a face.
 
 
 This is the current set of faces and their emotions:
@@ -59,6 +60,7 @@ This is the current set of faces and their emotions:
 * -- idle2: another calm animation that makes Eeve look sleepy.
 * -- idle3: same as above, but now full-on sleep mode.
 * -- init: Eeve appears and changes the face color. (loaded only after face change).
+* -- party: Eeve is having a ball, a disco ball!
 
 ***
 ## Foxkeh
@@ -69,6 +71,7 @@ This is the current set of faces and their emotions:
 * -- init: starting with a black screen, the eyes and later the face fade in. Only loaded after a face change.
 * -- looking: Foxkeh looking around.
 * -- tilt: Foxkeh tilting his head like a dog (or fox?) would do sometimes.
+* -- party: Seizure warning! foxkeh likes to strobe when partying!
 
 ***
 
