@@ -62,7 +62,7 @@ This is the current set of faces and their emotions:
 
 ***
 ## Foxkeh
-* -- badge: Foxkeh is looking like the badge (yello face, led-matrix for eyes and chips for eyebrows). there are some animations on the leds and the eyebrows move a bit.
+* -- badge: Foxkeh is looking like the badge (yellow face, led-matrix for eyes and chips for eyebrows). there are some animations on the leds and the eyebrows move a bit.
 * -- coon: Foxkeh is mischievous and turns into a trash panda, stealing precious information!
 * -- fri3d: the fri3d logo is shown above the fox face, showing the resemblance.
 * -- idle: Foxkeh is seen 'breathing' slowly.
