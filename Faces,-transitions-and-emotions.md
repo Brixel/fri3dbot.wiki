@@ -83,6 +83,7 @@ This is the current set of faces and their emotions:
 * -- idle: Gearhead is just cranking away... nothing happening.
 * -- idle2: same as above, except the colors change and the eyes move.
 * -- init: same as idle, but only loaded after a face change.
+* -- party: disco disco!
 
 ***
 ## RoboFace
@@ -91,6 +92,7 @@ This is the current set of faces and their emotions:
 * -- init: Roboface looks left and right. Only loaded after a face change.
 * -- loading: the eyes become tapes that spin while the LED bar slowly fills with green bars.
 * -- looking: just Roboface looking around. The LED bar fills up in the direction Roboface is looking.
+* -- party: more disco disco!
 
 ***
 
