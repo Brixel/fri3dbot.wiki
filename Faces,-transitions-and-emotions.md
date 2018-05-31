@@ -93,6 +93,7 @@ This is the current set of faces and their emotions:
 * -- loading: the eyes become tapes that spin while the LED bar slowly fills with green bars.
 * -- looking: just Roboface looking around. The LED bar fills up in the direction Roboface is looking.
 * -- party: more disco disco!
+* -- psyche: a tribute to pierre henry's psyche rock
 
 ***
 
