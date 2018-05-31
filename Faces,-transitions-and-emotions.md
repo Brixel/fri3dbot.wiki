@@ -50,6 +50,7 @@ This is the current set of faces and their emotions:
 * -- looking: same animation as init, but init is only loaded when the face changes to bend-r, the looking animation could be triggered again later.
 * -- smoking: looking a bit angry, bend-r is smoking one of his zuban cigars.
 * -- party: bend-r is showing what a pair of RGB eyes can do!
+* -- fri3dleds: bend-r is getting a visit from some old friends...
 
 ***
 ## Eeve
