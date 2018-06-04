@@ -95,6 +95,7 @@ This is the current set of faces and their emotions:
 * -- looking: just Roboface looking around. The LED bar fills up in the direction Roboface is looking.
 * -- party: more disco disco!
 * -- psyche: a tribute to pierre henry's psyche rock
+* -- talking: a quick animation of the mouth turning red as if 'talking', and a little wink at the end.
 
 ***
 
