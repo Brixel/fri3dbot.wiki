@@ -85,6 +85,7 @@ This is the current set of faces and their emotions:
 * -- idle2: same as above, except the colors change and the eyes move.
 * -- init: same as idle, but only loaded after a face change.
 * -- party: disco disco!
+* -- high: droopy eyes and slow moving pupils
 
 ***
 ## RoboFace
