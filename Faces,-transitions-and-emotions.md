@@ -30,7 +30,7 @@ This is the current set of faces and their emotions:
 * -- init: 1 frame: showing ledFace in the 'off' state (all dark 'pixels').
 * -- laughing: a set of 3 frames showing ledFace with happy eyes (^^,) and an open mouth, as if laughing.
 * -- looking: a set of 4 frames showing ledFace looking around.
-* -- party: only triggered at night time, this set of 4 pixels shows ledFace enjoying a glass of Duvel.
+* -- party: only triggered at night time, this set of 4 frames shows ledFace enjoying a glass of Duvel.
 * -- robot: a set of 8 frames showing ledFace with square eyes and a sort of 'grill' for a mouth.
 * -- sleeping: only triggered in the evening/night: showing ledFace sleeping with flat eyes that move up and down (--_--).
 * -- special1: 1 frame showing ledFace winking (O.-).
